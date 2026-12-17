@@ -1,0 +1,5 @@
+.DS_Store
+build/
+*.obj
+controller_test
+controller_test.exe
