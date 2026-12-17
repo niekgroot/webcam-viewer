@@ -20,7 +20,7 @@ Get the latest zip for your system from [Releases](../../releases).
 - **Mac**: unzip and move **Webcam Viewer.app** to Applications. The app isn't notarized, so
   the first time, right-click it and choose **Open**, then **Open** again. If macOS says the app is
   damaged, run `xattr -cr "/Applications/Webcam Viewer.app"` in Terminal.
-- **Windows**: unzip and run **WebcamViewer.exe**, keeping `WebcamViewer.exe.manifest` next to it.
+- **Windows**: unzip and run **WebcamViewer.exe**.
   There's nothing to install. If SmartScreen warns you, choose **More info**, then **Run anyway**.
 
 ## Use
