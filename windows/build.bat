@@ -12,7 +12,7 @@ call "%vs%\VC\Auxiliary\Build\vcvars64.bat" >nul || exit /b 1
 
 :build
 if not exist build mkdir build
-cl /nologo /std:c++17 /O2 /MT /EHsc /W4 /utf-8 /DUNICODE /D_UNICODE /DNOMINMAX /Fobuild\ main.cpp /Febuild\WebcamViewer.exe /link /SUBSYSTEM:WINDOWS || exit /b 1
+cl /nologo /std:c++17 /O2 /MT /EHsc /W4 /utf-8 /DUNICODE /D_UNICODE /DNOMINMAX /Fobuild\ main.cpp /Febuild\WebcamViewer.exe /link /SUBSYSTEM:WINDOWS /MANIFEST:EMBED || exit /b 1
 echo Built build\WebcamViewer.exe
 exit /b 0
 

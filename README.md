@@ -77,7 +77,7 @@ Needs Visual Studio, or its Build Tools, with the "Desktop development with C++"
     build.bat
     build\WebcamViewer.exe
 
-The result is a single .exe (plus its manifest) with nothing to install.
+The result is a single .exe with nothing to install.
 
 ### Tests
 
